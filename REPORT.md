@@ -1,6 +1,6 @@
 # Day 13 — Daily report
 
-**Topics:** pretraining objectives and learned representations; feature extraction
+**Topics learned:** pretraining objectives and learned representations; feature extraction
 vs fine-tuning; frozen layers; domain shift; model/data provenance and licensing;
 how to decide whether a measured difference is an improvement.
 

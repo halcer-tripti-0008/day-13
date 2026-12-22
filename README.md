@@ -141,6 +141,16 @@ Two things are *not* held constant, and both are stated rather than hidden:
 * **`scratch_full` uses 960 labels.** It is a reference for how much headroom
   exists, never a fair pair.
 
+### Data requirements
+
+The label-efficiency sweep exists to answer the data-requirement question
+directly: the same three arms are trained on 40, 80, 160, 320 and 640 labelled
+rows, five seeds each, and the paired difference is taken at every budget. A
+pretrained encoder should need *fewer labels* for the same score; a from-scratch
+network should catch up as labels arrive. `results/learning_curve.csv` holds the
+75 runs behind that table, and the per-budget contrasts are gated exactly like
+the main matrix.
+
 ### The claim gate
 
 `src/governance.py` decides what a result may be called. A difference is
