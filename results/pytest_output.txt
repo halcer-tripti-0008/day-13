@@ -5,5 +5,5 @@ suite is run afterwards and is green.
 
 ........................................................................ [ 66%]
 .....................................                                    [100%]
-109 passed, 2 deselected in 4.37s
+109 passed, 2 deselected in 5.53s
 

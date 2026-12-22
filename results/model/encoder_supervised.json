@@ -32,7 +32,7 @@
     "best_epoch": 2,
     "best_validation_loss": 0.48599275848478996,
     "final_train_loss": 0.4828605569817118,
-    "seconds": 0.26045560000056867,
+    "seconds": 0.4007355999929132,
     "config": {
       "source_rows": 6000,
       "fit_rows": 5100,
