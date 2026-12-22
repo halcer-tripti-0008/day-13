@@ -396,8 +396,9 @@ the fitted statistics, the training curve and the final weights bit-identical
 **1. When is feature extraction preferable to fine-tuning?**
 When the target set is small, the target task is close to the source task, and
 compute or risk is limited. Freezing leaves 13 trainable parameters here, so it
-cannot overfit 160 rows, it is 3× cheaper per run than the autoencoder arm, and
-its encoder is provably unchanged (`encoder_hash_initial == encoder_hash_final`).
+cannot overfit 160 rows, it costs about half of what the autoencoder arm costs
+per run, and its encoder is provably unchanged
+(`encoder_hash_initial == encoder_hash_final`).
 Fine-tuning is preferable when the domains differ in a way that needs the
 representation *reshaped* and there are enough labels to do it without
 destroying the prior. In this matrix freezing scored 0.783 and fine-tuning at
