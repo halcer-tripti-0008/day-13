@@ -23,14 +23,14 @@ All arms use the same 14-feature input pipeline, the same `24 → 12 → 1` netw
 
 | arm | seeds | trainable params | val AUC | test AUC | test F1 | test log loss | seconds/run |
 |---|---|---|---|---|---|---|---|
-| `scratch` | 5 | 673 | 0.787 ± 0.009 | 0.781 ± 0.015 | 0.598 ± 0.019 | 0.509 ± 0.014 | 0.11 |
-| `feature_extract` | 5 | 13 | 0.805 ± 0.012 | 0.783 ± 0.010 | 0.560 ± 0.046 | 0.501 ± 0.005 | 0.23 |
-| `fine_tune` | 5 | 673 | 0.801 ± 0.017 | 0.779 ± 0.006 | 0.590 ± 0.025 | 0.509 ± 0.005 | 0.15 |
-| `self_supervised` | 5 | 13 | 0.808 ± 0.015 | 0.792 ± 0.010 | 0.606 ± 0.036 | 0.494 ± 0.008 | 0.45 |
-| `frozen_random` | 5 | 13 | 0.702 ± 0.045 | 0.709 ± 0.058 | 0.538 ± 0.067 | 0.556 ± 0.034 | 0.28 |
-| `scratch_own_prep` | 5 | 673 | 0.788 ± 0.014 | 0.776 ± 0.014 | 0.584 ± 0.024 | 0.508 ± 0.014 | 0.07 |
-| `fine_tune_lr` | 5 | 673 | 0.804 ± 0.015 | 0.782 ± 0.004 | 0.603 ± 0.026 | 0.506 ± 0.004 | 0.09 |
-| `scratch_full` | 5 | 673 | 0.816 ± 0.002 | 0.797 ± 0.003 | 0.564 ± 0.071 | 0.488 ± 0.003 | 0.23 |
+| `scratch` | 5 | 673 | 0.787 ± 0.009 | 0.781 ± 0.015 | 0.598 ± 0.019 | 0.509 ± 0.014 | 0.09 |
+| `feature_extract` | 5 | 13 | 0.805 ± 0.012 | 0.783 ± 0.010 | 0.560 ± 0.046 | 0.501 ± 0.005 | 0.20 |
+| `fine_tune` | 5 | 673 | 0.801 ± 0.017 | 0.779 ± 0.006 | 0.590 ± 0.025 | 0.509 ± 0.005 | 0.16 |
+| `self_supervised` | 5 | 13 | 0.808 ± 0.015 | 0.792 ± 0.010 | 0.606 ± 0.036 | 0.494 ± 0.008 | 0.47 |
+| `frozen_random` | 5 | 13 | 0.702 ± 0.045 | 0.709 ± 0.058 | 0.538 ± 0.067 | 0.556 ± 0.034 | 0.31 |
+| `scratch_own_prep` | 5 | 673 | 0.788 ± 0.014 | 0.776 ± 0.014 | 0.584 ± 0.024 | 0.508 ± 0.014 | 0.10 |
+| `fine_tune_lr` | 5 | 673 | 0.804 ± 0.015 | 0.782 ± 0.004 | 0.603 ± 0.026 | 0.506 ± 0.004 | 0.12 |
+| `scratch_full` | 5 | 673 | 0.816 ± 0.002 | 0.797 ± 0.003 | 0.564 ± 0.071 | 0.488 ± 0.003 | 0.30 |
 
 Charts: `results/curves/<arm>_loss.svg`, `<arm>_auc.svg`, `test_auc.svg`, `trainable_parameters.svg`, `learning_curve.svg`, `domain_shift.svg`, `pretrain_supervised_loss.svg`, `pretrain_self_supervised_mse.svg`.
 
@@ -98,8 +98,8 @@ A steeper slope means labels pay off faster; a flatter line means the arm alread
 
 | encoder | objective | rows | epochs run / budget | best val loss | holdout metric | value | seconds |
 |---|---|---|---|---|---|---|---|
-| `day13-encoder-supervised` | supervised binary classification on the source label (downgrade) | 5100 | 14 / 60 | 0.486 | source holdout ROC-AUC | 0.819 | 0.40 |
-| `day13-encoder-self_supervised` | denoising autoencoder reconstruction on source features (no labels) | 5100 | 60 / 60 | 0.084 | clean reconstruction MSE (lower is better) | 0.019 | 4.27 |
+| `day13-encoder-supervised` | supervised binary classification on the source label (downgrade) | 5100 | 14 / 60 | 0.486 | source holdout ROC-AUC | 0.819 | 0.28 |
+| `day13-encoder-self_supervised` | denoising autoencoder reconstruction on source features (no labels) | 5100 | 60 / 60 | 0.084 | clean reconstruction MSE (lower is better) | 0.019 | 3.01 |
 
 The supervised row's holdout score is ROC-AUC on held-out source rows; the self-supervised row's is mean squared error on clean held-out source rows (lower is better). They are different units on purpose — the two objectives are not ranked against each other here.
 
@@ -112,9 +112,9 @@ The supervised row's holdout score is ROC-AUC on held-out source rows; the self-
 
 | model | role | params | trained on | seed | code version | licence |
 |---|---|---|---|---|---|---|
-| `day13-encoder-supervised` | pretrained encoder (supervised) | 673 | source_subscribers.csv | 7 | f6e20e3 | project-owned weights, trained on synthetic data in this repository |
-| `day13-encoder-self_supervised` | pretrained encoder (self_supervised) | 1478 | source_subscribers.csv | 8 | f6e20e3 | project-owned weights, trained on synthetic data in this repository |
-| `day13-target-self_supervised` | fine-tuned target model (headline arm) | 673 | churn.csv | 11 | f6e20e3 | project-owned weights, trained on synthetic data in this repository |
+| `day13-encoder-supervised` | pretrained encoder (supervised) | 673 | source_subscribers.csv | 7 | a484d15 | project-owned weights, trained on synthetic data in this repository |
+| `day13-encoder-self_supervised` | pretrained encoder (self_supervised) | 1478 | source_subscribers.csv | 8 | a484d15 | project-owned weights, trained on synthetic data in this repository |
+| `day13-target-self_supervised` | fine-tuned target model (headline arm) | 673 | churn.csv | 11 | a484d15 | project-owned weights, trained on synthetic data in this repository |
 
 **Licence review.** No third-party weights were downloaded or used. Every encoder in this repository was trained here on project-owned synthetic data, so the only licences that apply are this repository's own.
 
@@ -130,8 +130,8 @@ The supervised row's holdout score is ROC-AUC on held-out source rows; the self-
 
 * Same seed, two runs of `feature_extract`: identical history (53 epochs) = **True**, identical parameters = **True** (`a40c4ec83fb8dac4`).
 * A different seed changes the parameters = **True** (`9ccef5836db75735`).
-* Environment: Python 3.12.10, NumPy 2.3.5, Windows-11-10.0.26300-SP0, commit `f6e20e3`.
-* Runtime: 34.2 s for the whole experiment (pretraining + 40 arm runs + 75 label-budget runs + diagnostics).
+* Environment: Python 3.12.10, NumPy 2.3.5, Windows-11-10.0.26300-SP0, commit `a484d15`.
+* Runtime: 33.7 s for the whole experiment (pretraining + 40 arm runs + 75 label-budget runs + diagnostics).
 
 ## Caveats stated up front
 

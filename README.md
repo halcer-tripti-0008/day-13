@@ -177,11 +177,11 @@ the machine-readable source; timings are from that run.
 | `scratch` | primary | 673 | 0.787 ± 0.009 | 0.781 ± 0.015 | 0.598 | 0.509 | 0.1 |
 | `feature_extract` | primary | 13 | 0.805 ± 0.012 | 0.783 ± 0.010 | 0.560 | 0.501 | 0.2 |
 | `fine_tune` | primary | 673 | 0.801 ± 0.017 | 0.779 ± 0.006 | 0.590 | 0.509 | 0.2 |
-| `self_supervised` | primary | 13 | 0.808 ± 0.015 | 0.792 ± 0.010 | 0.606 | 0.494 | 0.4 |
+| `self_supervised` | primary | 13 | 0.808 ± 0.015 | 0.792 ± 0.010 | 0.606 | 0.494 | 0.5 |
 | `frozen_random` | control | 13 | 0.702 ± 0.045 | 0.709 ± 0.058 | 0.538 | 0.556 | 0.3 |
 | `scratch_own_prep` | control | 673 | 0.788 ± 0.014 | 0.776 ± 0.014 | 0.584 | 0.508 | 0.1 |
 | `fine_tune_lr` | sensitivity | 673 | 0.804 ± 0.015 | 0.782 ± 0.004 | 0.603 | 0.506 | 0.1 |
-| `scratch_full` | reference | 673 | 0.816 ± 0.002 | 0.797 ± 0.003 | 0.564 | 0.488 | 0.2 |
+| `scratch_full` | reference | 673 | 0.816 ± 0.002 | 0.797 ± 0.003 | 0.564 | 0.488 | 0.3 |
 
 Charts: `results/curves/test_auc.svg`, `trainable_parameters.svg`,
 `learning_curve.svg`, `domain_shift.svg`, `pretrain_supervised_loss.svg`,
@@ -208,7 +208,7 @@ Charts: `results/curves/test_auc.svg`, `trainable_parameters.svg`,
   autoencoder's encoder reaches 0.792 test AUC — the best arm in the matrix —
   without ever seeing a source label. On a 14-feature table the reconstruction
   objective keeps more of the input than a single supervised boundary does.
-* **The label-free prior also costs the most.** ≈0.4 s per run against ≈0.1 s for
+* **The label-free prior also costs the most.** ≈0.5 s per run against ≈0.1 s for
   `scratch`, because the autoencoder trains four layers instead of three. (Timings
   on this machine vary by ±0.05 s between runs; the ratio, not the absolute, is
   the point.)
