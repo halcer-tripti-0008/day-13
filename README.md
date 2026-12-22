@@ -50,7 +50,7 @@ day_13/
 │   ├── reporting.py               # generated summary.md and console table
 │   └── svgplot.py                 # dependency-free chart writer
 ├── run_transfer.py                # CLI: full run / --fast / --only / --seeds
-├── tests/                         # 9 files, 70 tests
+├── tests/                         # 9 test files + conftest, 111 tests
 ├── results/                       # committed evidence from the real run
 ├── README.md                      # this file
 ├── REPORT.md                      # daily report, bug write-up, viva answers
@@ -93,8 +93,9 @@ of the reasons the pretrained model is trained here rather than downloaded.
 | rows | 1,600 | 6,000 |
 | positive rate | 0.312 | 0.340 |
 | contract mix | 58 / 24 / 18 % | 42 / 30 / 28 % |
-| price level | mean ≈ 66 | mean ≈ 87 |
-| usage level | mean ≈ 51 GB | mean ≈ 80 GB |
+| price level | mean 68.7 | mean 88.3 |
+| usage level | mean 49.0 GB | mean 73.2 GB |
+| tenure | mean 22.2 months | mean 29.9 months |
 | ticket weight in the log-odds | 0.40 | 0.55 |
 
 Both generators use the same seven numeric and two categorical drivers with
