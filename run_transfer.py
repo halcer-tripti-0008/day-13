@@ -42,6 +42,14 @@ def parse_args(argv=None):
         action="store_true",
         help="skip the label-efficiency sweep",
     )
+    parser.add_argument(
+        "--results-dir",
+        default=None,
+        help=(
+            "where to write artifacts (default: results/; --fast defaults to "
+            "results_fast/ so a smoke run cannot overwrite the committed evidence)"
+        ),
+    )
     return parser.parse_args(argv)
 
 
@@ -53,6 +61,13 @@ def main(argv=None) -> int:
     epochs = config.FAST_EPOCHS if args.fast else config.EPOCHS
     patience = config.FAST_PATIENCE if args.fast else config.EARLY_STOPPING_PATIENCE
     pretrain_epochs = config.FAST_PRETRAIN_EPOCHS if args.fast else config.PRETRAIN_EPOCHS
+
+    if args.results_dir:
+        results_dir = Path(args.results_dir)
+    elif args.fast:
+        results_dir = config.ROOT / "results_fast"
+    else:
+        results_dir = config.RESULTS_DIR
 
     print("preparing datasets and the shared input pipeline ...", flush=True)
     prepared = transfer.prepare()
@@ -171,8 +186,8 @@ def main(argv=None) -> int:
         "seconds": time.perf_counter() - started,
     }
 
-    artifacts.save_bundle(bundle, config.RESULTS_DIR)
-    print(f"artifacts written to {Path(config.RESULTS_DIR)}")
+    artifacts.save_bundle(bundle, results_dir)
+    print(f"artifacts written to {results_dir}")
     print()
     print(artifacts.reporting.render_console(bundle))
     return 0

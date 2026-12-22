@@ -144,12 +144,20 @@ def utc_now() -> str:
 
 
 def git_commit(root: Optional[Path] = None) -> str:
-    """Current commit, or ``"uncommitted"`` when git cannot answer."""
+    """Current commit, suffixed ``-dirty`` when the tree has uncommitted changes.
+
+    A version string that silently claims to describe code it does not describe
+    is worse than no version string, so the dirty flag is part of the record.
+    """
     root = Path(root or config.ROOT)
     try:
-        return subprocess.check_output(
+        commit = subprocess.check_output(
             ["git", "rev-parse", "--short", "HEAD"], cwd=str(root), text=True, stderr=subprocess.DEVNULL
         ).strip()
+        status = subprocess.check_output(
+            ["git", "status", "--porcelain"], cwd=str(root), text=True, stderr=subprocess.DEVNULL
+        ).strip()
+        return f"{commit}-dirty" if status else commit
     except Exception:
         return "uncommitted"
 

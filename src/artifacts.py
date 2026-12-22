@@ -367,7 +367,8 @@ def save_bundle(bundle: Dict[str, object], results_dir: Path) -> None:
         _save_arm_charts(arm_runs, results_dir / "curves")
 
     _save_pretraining_charts(bundle["pretrained"], results_dir / "curves")  # type: ignore[arg-type]
-    _save_learning_curve_chart(bundle["learning_curve"], results_dir / "curves")  # type: ignore[arg-type]
+    if bundle["learning_curve"]:
+        _save_learning_curve_chart(bundle["learning_curve"], results_dir / "curves")  # type: ignore[arg-type]
     _save_summary_charts(bundle, results_dir / "curves")
 
     _runs_csv(runs, results_dir / "strategies.csv")
