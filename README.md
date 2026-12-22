@@ -16,7 +16,7 @@ same split with the same rule for deciding what counts as an improvement.
 | **Headline** | the pretrained representation beats frozen *random* features by **+0.074 AUC**; it does **not** beat training from scratch at 160 labels |
 | **Best label-efficiency result** | at 40 labels the frozen encoder leads by +0.055 AUC, but one seed disagrees, so the gate refuses the claim |
 | **Reproducibility** | same seed reproduces every epoch and every weight bit-for-bit |
-| **Runtime** | 30 s for the full experiment on CPU; test suite ≈ 40 s |
+| **Runtime** | 30 s for the full experiment on CPU; test suite ≈ 5 s |
 
 Everything is NumPy: layers, freezing, Adam, the denoising autoencoder, the
 metrics, the bootstrap and the SVG chart writer. No PyTorch, scikit-learn,
@@ -173,14 +173,14 @@ the machine-readable source; timings are from that run.
 
 | arm | role | params trained | val AUC | test AUC | test F1 | test log loss | seconds |
 |---|---|---|---|---|---|---|---|
-| `scratch` | primary | 673 | 0.787 ± 0.009 | 0.781 ± 0.015 | 0.598 | 0.509 | 0.14 |
-| `feature_extract` | primary | 13 | 0.805 ± 0.012 | 0.783 ± 0.010 | 0.560 | 0.501 | 0.21 |
-| `fine_tune` | primary | 673 | 0.801 ± 0.017 | 0.779 ± 0.006 | 0.590 | 0.509 | 0.17 |
-| `self_supervised` | primary | 13 | 0.808 ± 0.015 | 0.792 ± 0.010 | 0.606 | 0.494 | 0.45 |
-| `frozen_random` | control | 13 | 0.702 ± 0.045 | 0.709 ± 0.058 | 0.538 | 0.556 | 0.26 |
-| `scratch_own_prep` | control | 673 | 0.788 ± 0.014 | 0.776 ± 0.014 | 0.584 | 0.508 | 0.07 |
+| `scratch` | primary | 673 | 0.787 ± 0.009 | 0.781 ± 0.015 | 0.598 | 0.509 | 0.08 |
+| `feature_extract` | primary | 13 | 0.805 ± 0.012 | 0.783 ± 0.010 | 0.560 | 0.501 | 0.19 |
+| `fine_tune` | primary | 673 | 0.801 ± 0.017 | 0.779 ± 0.006 | 0.590 | 0.509 | 0.15 |
+| `self_supervised` | primary | 13 | 0.808 ± 0.015 | 0.792 ± 0.010 | 0.606 | 0.494 | 0.43 |
+| `frozen_random` | control | 13 | 0.702 ± 0.045 | 0.709 ± 0.058 | 0.538 | 0.556 | 0.28 |
+| `scratch_own_prep` | control | 673 | 0.788 ± 0.014 | 0.776 ± 0.014 | 0.584 | 0.508 | 0.08 |
 | `fine_tune_lr` | sensitivity | 673 | 0.804 ± 0.015 | 0.782 ± 0.004 | 0.603 | 0.506 | 0.07 |
-| `scratch_full` | reference | 673 | 0.816 ± 0.002 | 0.797 ± 0.003 | 0.564 | 0.488 | 0.21 |
+| `scratch_full` | reference | 673 | 0.816 ± 0.002 | 0.797 ± 0.003 | 0.564 | 0.488 | 0.23 |
 
 Charts: `results/curves/test_auc.svg`, `trainable_parameters.svg`,
 `learning_curve.svg`, `domain_shift.svg`, `pretrain_supervised_loss.svg`,
@@ -207,8 +207,10 @@ Charts: `results/curves/test_auc.svg`, `trainable_parameters.svg`,
   autoencoder's encoder reaches 0.792 test AUC — the best arm in the matrix —
   without ever seeing a source label. On a 14-feature table the reconstruction
   objective keeps more of the input than a single supervised boundary does.
-* **The label-free prior also costs the most.** 0.45 s per run against 0.14 s,
-  because the autoencoder trains four layers instead of three.
+* **The label-free prior also costs the most.** 0.43 s per run against 0.08 s for
+  `scratch`, because the autoencoder trains four layers instead of three. (Timings
+  on this machine are noisy at the 0.1 s scale; the ratio, not the absolute, is
+  the point.)
 * **The shared scaler is not doing the work.** `scratch_own_prep` (scaler fitted
   on target rows) scores 0.776 against `scratch`'s 0.781: −0.005 [−0.021, 0.007].
   The fairness choice costs the baseline nothing measurable.
