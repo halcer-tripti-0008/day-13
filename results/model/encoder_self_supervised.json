@@ -1,0 +1,65 @@
+{
+  "model_id": "day13-encoder-self_supervised",
+  "layer_sizes": [
+    14,
+    24,
+    12,
+    12,
+    24,
+    14
+  ],
+  "hidden_activation": "relu",
+  "output_activation": "linear",
+  "encoder_layers": 2,
+  "seed": 8,
+  "objective": "denoising autoencoder reconstruction on source features (no labels)",
+  "record": {
+    "name": "self_supervised_source",
+    "objective": "denoising autoencoder reconstruction on source features (no labels)",
+    "architecture": [
+      14,
+      24,
+      12,
+      12,
+      24,
+      14
+    ],
+    "encoder_layers": 2,
+    "encoder_widths": [
+      14,
+      24,
+      12
+    ],
+    "parameters": 1478,
+    "encoder_parameters": 660,
+    "epochs_run": 60,
+    "best_epoch": 57,
+    "best_validation_loss": 0.08408823993129816,
+    "final_train_loss": 0.08105964163431029,
+    "seconds": 3.3611633999971673,
+    "config": {
+      "source_rows": 6000,
+      "fit_rows": 5100,
+      "validation_rows": 900,
+      "epochs": 60,
+      "batch_size": 128,
+      "learning_rate": 0.003,
+      "l2": 0.0001,
+      "patience": 12,
+      "corruption_probability": 0.15,
+      "seed": 8
+    },
+    "extra": {
+      "best_denoised_validation_mse": 0.08408823993129816,
+      "clean_validation_mse": 0.018879158973172838,
+      "input_variance": 0.6055505506129756
+    },
+    "trainable_layers": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="440" viewBox="0 0 780 440" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="780" height="440" fill="#ffffff"/>
+<text x="78" y="28" font-size="17" font-weight="600" fill="#111111">Supervised pretraining on the source task</text>
+<line x1="78.0" y1="54" x2="78.0" y2="382" stroke="#e6e6e6" stroke-width="1"/>
+<text x="78.0" y="402" font-size="11" fill="#444444" text-anchor="middle">1.00</text>
+<line x1="176.4" y1="54" x2="176.4" y2="382" stroke="#e6e6e6" stroke-width="1"/>
+<text x="176.4" y="402" font-size="11" fill="#444444" text-anchor="middle">3.60</text>
+<line x1="274.8" y1="54" x2="274.8" y2="382" stroke="#e6e6e6" stroke-width="1"/>
+<text x="274.8" y="402" font-size="11" fill="#444444" text-anchor="middle">6.20</text>
+<line x1="373.2" y1="54" x2="373.2" y2="382" stroke="#e6e6e6" stroke-width="1"/>
+<text x="373.2" y="402" font-size="11" fill="#444444" text-anchor="middle">8.80</text>
+<line x1="471.6" y1="54" x2="471.6" y2="382" stroke="#e6e6e6" stroke-width="1"/>
+<text x="471.6" y="402" font-size="11" fill="#444444" text-anchor="middle">11.4</text>
+<line x1="570.0" y1="54" x2="570.0" y2="382" stroke="#e6e6e6" stroke-width="1"/>
+<text x="570.0" y="402" font-size="11" fill="#444444" text-anchor="middle">14.0</text>
+<line x1="78" y1="382.0" x2="570" y2="382.0" stroke="#eeeeee" stroke-width="1"/>
+<text x="68" y="386.0" font-size="11" fill="#444444" text-anchor="end">0.480</text>
+<line x1="78" y1="316.4" x2="570" y2="316.4" stroke="#eeeeee" stroke-width="1"/>
+<text x="68" y="320.4" font-size="11" fill="#444444" text-anchor="end">0.488</text>
+<line x1="78" y1="250.8" x2="570" y2="250.8" stroke="#eeeeee" stroke-width="1"/>
+<text x="68" y="254.8" font-size="11" fill="#444444" text-anchor="end">0.497</text>
+<line x1="78" y1="185.2" x2="570" y2="185.2" stroke="#eeeeee" stroke-width="1"/>
+<text x="68" y="189.2" font-size="11" fill="#444444" text-anchor="end">0.506</text>
+<line x1="78" y1="119.6" x2="570" y2="119.6" stroke="#eeeeee" stroke-width="1"/>
+<text x="68" y="123.6" font-size="11" fill="#444444" text-anchor="end">0.514</text>
+<line x1="78" y1="54.0" x2="570" y2="54.0" stroke="#eeeeee" stroke-width="1"/>
+<text x="68" y="58.0" font-size="11" fill="#444444" text-anchor="end">0.523</text>
+<line x1="78" y1="382" x2="570" y2="382" stroke="#333333" stroke-width="1.4"/>
+<line x1="78" y1="54" x2="78" y2="382" stroke="#333333" stroke-width="1.4"/>
+<text x="324.0" y="424" font-size="12" fill="#222222" text-anchor="middle">epoch</text>
+<text x="18" y="218.0" font-size="12" fill="#222222" text-anchor="middle" transform="rotate(-90 18 218.0)">binary cross-entropy</text>
+<polyline points="78.0,76.6 115.8,256.2 153.7,288.1 191.5,306.8 229.4,318.5 267.2,322.3 305.1,333.3 342.9,337.7 380.8,338.4 418.6,345.7 456.5,348.9 494.3,356.8 532.2,359.4 570.0,357.6" fill="none" stroke="#1f4e79" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="588" y1="60" x2="616" y2="60" stroke="#1f4e79" stroke-width="2.6"/>
+<text x="622" y="64" font-size="11.5" fill="#222222">source train loss</text>
+<polyline points="78.0,170.5 115.8,333.8 153.7,318.0 191.5,314.1 229.4,305.6 267.2,298.6 305.1,299.8 342.9,294.3 380.8,290.4 418.6,283.9 456.5,292.0 494.3,294.6 532.2,291.1 570.0,279.7" fill="none" stroke="#c00000" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="588" y1="82" x2="616" y2="82" stroke="#c00000" stroke-width="2.6"/>
+<text x="622" y="86" font-size="11.5" fill="#222222">source validation loss</text>
+</svg>

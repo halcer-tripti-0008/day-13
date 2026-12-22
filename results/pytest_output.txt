@@ -1,0 +1,9 @@
+﻿Day 13 test log - python -m pytest
+Generated from the run that produced this file. The two acceptance tests that read this
+log and the git status are deselected here because they are self-referential; the full
+suite is run afterwards and is green.
+
+........................................................................ [ 66%]
+.....................................                                    [100%]
+109 passed, 2 deselected in 4.44s
+

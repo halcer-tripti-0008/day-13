@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="470" viewBox="0 0 1040 470" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="1040" height="470" fill="#ffffff"/>
+<text x="78" y="28" font-size="17" font-weight="600" fill="#111111">ROC-AUC by arm (mean of seeds)</text>
+<line x1="78" y1="396.0" x2="850" y2="396.0" stroke="#eeeeee"/>
+<text x="68" y="400.0" font-size="11" fill="#444444" text-anchor="end">0</text>
+<line x1="78" y1="327.6" x2="850" y2="327.6" stroke="#eeeeee"/>
+<text x="68" y="331.6" font-size="11" fill="#444444" text-anchor="end">0.200</text>
+<line x1="78" y1="259.2" x2="850" y2="259.2" stroke="#eeeeee"/>
+<text x="68" y="263.2" font-size="11" fill="#444444" text-anchor="end">0.400</text>
+<line x1="78" y1="190.8" x2="850" y2="190.8" stroke="#eeeeee"/>
+<text x="68" y="194.8" font-size="11" fill="#444444" text-anchor="end">0.600</text>
+<line x1="78" y1="122.4" x2="850" y2="122.4" stroke="#eeeeee"/>
+<text x="68" y="126.4" font-size="11" fill="#444444" text-anchor="end">0.800</text>
+<line x1="78" y1="54.0" x2="850" y2="54.0" stroke="#eeeeee"/>
+<text x="68" y="58.0" font-size="11" fill="#444444" text-anchor="end">1.00</text>
+<rect x="91.5" y="126.9" width="31.3" height="269.1" fill="#1f4e79" rx="2"/>
+<text x="107.1" y="120.9" font-size="10.5" fill="#333333" text-anchor="middle">0.787</text>
+<rect x="126.2" y="129.0" width="31.3" height="267.0" fill="#c00000" rx="2"/>
+<text x="141.9" y="123.0" font-size="10.5" fill="#333333" text-anchor="middle">0.781</text>
+<text x="126.2" y="416" font-size="12" fill="#222222" text-anchor="middle">scratch</text>
+<rect x="188.0" y="120.7" width="31.3" height="275.3" fill="#1f4e79" rx="2"/>
+<text x="203.6" y="114.7" font-size="10.5" fill="#333333" text-anchor="middle">0.805</text>
+<rect x="222.8" y="128.2" width="31.3" height="267.8" fill="#c00000" rx="2"/>
+<text x="238.4" y="122.2" font-size="10.5" fill="#333333" text-anchor="middle">0.783</text>
+<text x="222.8" y="416" font-size="12" fill="#222222" text-anchor="middle">feature_extract</text>
+<rect x="284.5" y="121.9" width="31.3" height="274.1" fill="#1f4e79" rx="2"/>
+<text x="300.1" y="115.9" font-size="10.5" fill="#333333" text-anchor="middle">0.801</text>
+<rect x="319.2" y="129.5" width="31.3" height="266.5" fill="#c00000" rx="2"/>
+<text x="334.9" y="123.5" font-size="10.5" fill="#333333" text-anchor="middle">0.779</text>
+<text x="319.2" y="416" font-size="12" fill="#222222" text-anchor="middle">fine_tune</text>
+<rect x="381.0" y="119.6" width="31.3" height="276.4" fill="#1f4e79" rx="2"/>
+<text x="396.6" y="113.6" font-size="10.5" fill="#333333" text-anchor="middle">0.808</text>
+<rect x="415.8" y="125.1" width="31.3" height="270.9" fill="#c00000" rx="2"/>
+<text x="431.4" y="119.1" font-size="10.5" fill="#333333" text-anchor="middle">0.792</text>
+<text x="415.8" y="416" font-size="12" fill="#222222" text-anchor="middle">self_supervised</text>
+<rect x="477.5" y="156.0" width="31.3" height="240.0" fill="#1f4e79" rx="2"/>
+<text x="493.1" y="150.0" font-size="10.5" fill="#333333" text-anchor="middle">0.702</text>
+<rect x="512.2" y="153.6" width="31.3" height="242.4" fill="#c00000" rx="2"/>
+<text x="527.9" y="147.6" font-size="10.5" fill="#333333" text-anchor="middle">0.709</text>
+<text x="512.2" y="416" font-size="12" fill="#222222" text-anchor="middle">frozen_random</text>
+<rect x="574.0" y="126.5" width="31.3" height="269.5" fill="#1f4e79" rx="2"/>
+<text x="589.6" y="120.5" font-size="10.5" fill="#333333" text-anchor="middle">0.788</text>
+<rect x="608.8" y="130.7" width="31.3" height="265.3" fill="#c00000" rx="2"/>
+<text x="624.4" y="124.7" font-size="10.5" fill="#333333" text-anchor="middle">0.776</text>
+<text x="608.8" y="416" font-size="12" fill="#222222" text-anchor="middle">scratch_own_prep</text>
+<rect x="670.5" y="121.1" width="31.3" height="274.9" fill="#1f4e79" rx="2"/>
+<text x="686.1" y="115.1" font-size="10.5" fill="#333333" text-anchor="middle">0.804</text>
+<rect x="705.2" y="128.6" width="31.3" height="267.4" fill="#c00000" rx="2"/>
+<text x="720.9" y="122.6" font-size="10.5" fill="#333333" text-anchor="middle">0.782</text>
+<text x="705.2" y="416" font-size="12" fill="#222222" text-anchor="middle">fine_tune_lr</text>
+<rect x="767.0" y="116.8" width="31.3" height="279.2" fill="#1f4e79" rx="2"/>
+<text x="782.6" y="110.8" font-size="10.5" fill="#333333" text-anchor="middle">0.816</text>
+<rect x="801.8" y="123.5" width="31.3" height="272.5" fill="#c00000" rx="2"/>
+<text x="817.4" y="117.5" font-size="10.5" fill="#333333" text-anchor="middle">0.797</text>
+<text x="801.8" y="416" font-size="12" fill="#222222" text-anchor="middle">scratch_full</text>
+<line x1="78" y1="396" x2="850" y2="396" stroke="#333333" stroke-width="1.4"/>
+<text x="18" y="225.0" font-size="12" fill="#222222" text-anchor="middle" transform="rotate(-90 18 225.0)">ROC-AUC</text>
+<rect x="868" y="53" width="14" height="12" fill="#1f4e79" rx="2"/>
+<text x="888" y="64" font-size="11.5" fill="#222222">validation AUC</text>
+<rect x="868" y="75" width="14" height="12" fill="#c00000" rx="2"/>
+<text x="888" y="86" font-size="11.5" fill="#222222">test AUC</text>
+</svg>

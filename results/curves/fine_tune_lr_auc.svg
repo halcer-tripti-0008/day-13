@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="440" viewBox="0 0 780 440" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="780" height="440" fill="#ffffff"/>
+<text x="78" y="28" font-size="17" font-weight="600" fill="#111111">fine_tune_lr — validation scores (mean of 5 seeds)</text>
+<line x1="78.0" y1="54" x2="78.0" y2="382" stroke="#e6e6e6" stroke-width="1"/>
+<text x="78.0" y="402" font-size="11" fill="#444444" text-anchor="middle">1.00</text>
+<line x1="176.4" y1="54" x2="176.4" y2="382" stroke="#e6e6e6" stroke-width="1"/>
+<text x="176.4" y="402" font-size="11" fill="#444444" text-anchor="middle">9.00</text>
+<line x1="274.8" y1="54" x2="274.8" y2="382" stroke="#e6e6e6" stroke-width="1"/>
+<text x="274.8" y="402" font-size="11" fill="#444444" text-anchor="middle">17.0</text>
+<line x1="373.2" y1="54" x2="373.2" y2="382" stroke="#e6e6e6" stroke-width="1"/>
+<text x="373.2" y="402" font-size="11" fill="#444444" text-anchor="middle">25.0</text>
+<line x1="471.6" y1="54" x2="471.6" y2="382" stroke="#e6e6e6" stroke-width="1"/>
+<text x="471.6" y="402" font-size="11" fill="#444444" text-anchor="middle">33.0</text>
+<line x1="570.0" y1="54" x2="570.0" y2="382" stroke="#e6e6e6" stroke-width="1"/>
+<text x="570.0" y="402" font-size="11" fill="#444444" text-anchor="middle">41.0</text>
+<line x1="78" y1="382.0" x2="570" y2="382.0" stroke="#eeeeee" stroke-width="1"/>
+<text x="68" y="386.0" font-size="11" fill="#444444" text-anchor="end">0</text>
+<line x1="78" y1="316.4" x2="570" y2="316.4" stroke="#eeeeee" stroke-width="1"/>
+<text x="68" y="320.4" font-size="11" fill="#444444" text-anchor="end">0.200</text>
+<line x1="78" y1="250.8" x2="570" y2="250.8" stroke="#eeeeee" stroke-width="1"/>
+<text x="68" y="254.8" font-size="11" fill="#444444" text-anchor="end">0.400</text>
+<line x1="78" y1="185.2" x2="570" y2="185.2" stroke="#eeeeee" stroke-width="1"/>
+<text x="68" y="189.2" font-size="11" fill="#444444" text-anchor="end">0.600</text>
+<line x1="78" y1="119.6" x2="570" y2="119.6" stroke="#eeeeee" stroke-width="1"/>
+<text x="68" y="123.6" font-size="11" fill="#444444" text-anchor="end">0.800</text>
+<line x1="78" y1="54.0" x2="570" y2="54.0" stroke="#eeeeee" stroke-width="1"/>
+<text x="68" y="58.0" font-size="11" fill="#444444" text-anchor="end">1.00</text>
+<line x1="78" y1="382" x2="570" y2="382" stroke="#333333" stroke-width="1.4"/>
+<line x1="78" y1="54" x2="78" y2="382" stroke="#333333" stroke-width="1.4"/>
+<text x="324.0" y="424" font-size="12" fill="#222222" text-anchor="middle">epoch</text>
+<text x="18" y="218.0" font-size="12" fill="#222222" text-anchor="middle" transform="rotate(-90 18 218.0)">score</text>
+<polyline points="78.0,165.0 90.3,153.4 102.6,145.2 114.9,139.4 127.2,134.5 139.5,130.0 151.8,126.3 164.1,123.4 176.4,121.3 188.7,119.8 201.0,118.9 213.3,118.5 225.6,118.5 237.9,118.9 250.2,119.1 262.5,119.6 274.8,119.6 287.1,120.1 299.4,120.5 311.7,120.8 324.0,121.0 336.3,121.5 348.6,121.7 360.9,121.8 373.2,122.1 385.5,119.5 397.8,120.0 410.1,120.0 422.4,119.6 434.7,120.0 447.0,120.2 459.3,120.8 471.6,121.5 483.9,122.4 496.2,122.1 508.5,122.6 520.8,123.5 533.1,123.8 545.4,124.1 557.7,124.5 570.0,124.9" fill="none" stroke="#6a1b9a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="588" y1="60" x2="616" y2="60" stroke="#6a1b9a" stroke-width="2.6"/>
+<text x="622" y="64" font-size="11.5" fill="#222222">validation_roc_auc</text>
+<polyline points="78.0,238.7 90.3,239.9 102.6,214.1 114.9,212.6 127.2,210.9 139.5,217.4 151.8,219.2 164.1,218.4 176.4,213.0 188.7,205.2 201.0,199.8 213.3,189.0 225.6,186.8 237.9,184.1 250.2,186.4 262.5,189.1 274.8,187.4 287.1,185.8 299.4,185.0 311.7,186.2 324.0,187.7 336.3,187.0 348.6,185.7 360.9,187.1 373.2,190.7 385.5,178.8 397.8,182.1 410.1,183.6 422.4,182.6 434.7,182.9 447.0,187.9 459.3,187.9 471.6,183.2 483.9,182.3 496.2,184.9 508.5,182.6 520.8,182.6 533.1,183.9 545.4,184.2 557.7,181.6 570.0,181.6" fill="none" stroke="#2e7d32" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="588" y1="82" x2="616" y2="82" stroke="#2e7d32" stroke-width="2.6"/>
+<text x="622" y="86" font-size="11.5" fill="#222222">validation_f1</text>
+</svg>

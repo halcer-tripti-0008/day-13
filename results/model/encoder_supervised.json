@@ -1,0 +1,58 @@
+{
+  "model_id": "day13-encoder-supervised",
+  "layer_sizes": [
+    14,
+    24,
+    12,
+    1
+  ],
+  "hidden_activation": "relu",
+  "output_activation": "sigmoid",
+  "encoder_layers": 2,
+  "seed": 7,
+  "objective": "supervised binary classification on the source label (downgrade)",
+  "record": {
+    "name": "supervised_source",
+    "objective": "supervised binary classification on the source label (downgrade)",
+    "architecture": [
+      14,
+      24,
+      12,
+      1
+    ],
+    "encoder_layers": 2,
+    "encoder_widths": [
+      14,
+      24,
+      12
+    ],
+    "parameters": 673,
+    "encoder_parameters": 660,
+    "epochs_run": 14,
+    "best_epoch": 2,
+    "best_validation_loss": 0.48599275848478996,
+    "final_train_loss": 0.4828605569817118,
+    "seconds": 0.3161184999917168,
+    "config": {
+      "source_rows": 6000,
+      "fit_rows": 5100,
+      "validation_rows": 900,
+      "source_positive_rate": 0.3395,
+      "epochs": 60,
+      "batch_size": 128,
+      "learning_rate": 0.005,
+      "l2": 0.001,
+      "patience": 12,
+      "seed": 7
+    },
+    "extra": {
+      "source_holdout_roc_auc": 0.8185944411434608,
+      "source_holdout_log_loss": 0.48599275848478996
+    },
+    "trainable_layers": [
+      0,
+      1,
+      2
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="440" viewBox="0 0 780 440" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="780" height="440" fill="#ffffff"/>
+<text x="78" y="28" font-size="17" font-weight="600" fill="#111111">fine_tune_lr — loss curves (mean of 5 seeds)</text>
+<line x1="78.0" y1="54" x2="78.0" y2="382" stroke="#e6e6e6" stroke-width="1"/>
+<text x="78.0" y="402" font-size="11" fill="#444444" text-anchor="middle">1.00</text>
+<line x1="176.4" y1="54" x2="176.4" y2="382" stroke="#e6e6e6" stroke-width="1"/>
+<text x="176.4" y="402" font-size="11" fill="#444444" text-anchor="middle">9.00</text>
+<line x1="274.8" y1="54" x2="274.8" y2="382" stroke="#e6e6e6" stroke-width="1"/>
+<text x="274.8" y="402" font-size="11" fill="#444444" text-anchor="middle">17.0</text>
+<line x1="373.2" y1="54" x2="373.2" y2="382" stroke="#e6e6e6" stroke-width="1"/>
+<text x="373.2" y="402" font-size="11" fill="#444444" text-anchor="middle">25.0</text>
+<line x1="471.6" y1="54" x2="471.6" y2="382" stroke="#e6e6e6" stroke-width="1"/>
+<text x="471.6" y="402" font-size="11" fill="#444444" text-anchor="middle">33.0</text>
+<line x1="570.0" y1="54" x2="570.0" y2="382" stroke="#e6e6e6" stroke-width="1"/>
+<text x="570.0" y="402" font-size="11" fill="#444444" text-anchor="middle">41.0</text>
+<line x1="78" y1="382.0" x2="570" y2="382.0" stroke="#eeeeee" stroke-width="1"/>
+<text x="68" y="386.0" font-size="11" fill="#444444" text-anchor="end">0.285</text>
+<line x1="78" y1="316.4" x2="570" y2="316.4" stroke="#eeeeee" stroke-width="1"/>
+<text x="68" y="320.4" font-size="11" fill="#444444" text-anchor="end">0.371</text>
+<line x1="78" y1="250.8" x2="570" y2="250.8" stroke="#eeeeee" stroke-width="1"/>
+<text x="68" y="254.8" font-size="11" fill="#444444" text-anchor="end">0.457</text>
+<line x1="78" y1="185.2" x2="570" y2="185.2" stroke="#eeeeee" stroke-width="1"/>
+<text x="68" y="189.2" font-size="11" fill="#444444" text-anchor="end">0.544</text>
+<line x1="78" y1="119.6" x2="570" y2="119.6" stroke="#eeeeee" stroke-width="1"/>
+<text x="68" y="123.6" font-size="11" fill="#444444" text-anchor="end">0.630</text>
+<line x1="78" y1="54.0" x2="570" y2="54.0" stroke="#eeeeee" stroke-width="1"/>
+<text x="68" y="58.0" font-size="11" fill="#444444" text-anchor="end">0.716</text>
+<line x1="78" y1="382" x2="570" y2="382" stroke="#333333" stroke-width="1.4"/>
+<line x1="78" y1="54" x2="78" y2="382" stroke="#333333" stroke-width="1.4"/>
+<text x="324.0" y="424" font-size="12" fill="#222222" text-anchor="middle">epoch</text>
+<text x="18" y="218.0" font-size="12" fill="#222222" text-anchor="middle" transform="rotate(-90 18 218.0)">binary cross-entropy</text>
+<polyline points="78.0,83.4 90.3,162.9 102.6,208.4 114.9,232.7 127.2,246.8 139.5,257.4 151.8,266.5 164.1,274.1 176.4,281.0 188.7,288.1 201.0,294.6 213.3,301.0 225.6,306.2 237.9,311.7 250.2,316.3 262.5,321.4 274.8,325.5 287.1,330.5 299.4,334.5 311.7,339.0 324.0,343.1 336.3,348.0 348.6,351.9 360.9,356.6 373.2,359.4 385.5,303.2 397.8,306.1 410.1,310.1 422.4,265.7 434.7,269.5 447.0,273.1 459.3,276.6 471.6,280.6 483.9,284.2 496.2,289.2 508.5,292.9 520.8,295.8 533.1,300.1 545.4,303.5 557.7,306.5 570.0,310.7" fill="none" stroke="#1f4e79" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="588" y1="60" x2="616" y2="60" stroke="#1f4e79" stroke-width="2.6"/>
+<text x="622" y="64" font-size="11.5" fill="#222222">train_loss</text>
+<polyline points="78.0,76.6 90.3,145.5 102.6,179.8 114.9,194.2 127.2,201.0 139.5,205.2 151.8,207.8 164.1,209.6 176.4,210.1 188.7,210.3 201.0,209.7 213.3,210.8 225.6,210.0 237.9,208.6 250.2,205.2 262.5,203.5 274.8,201.3 287.1,196.8 299.4,192.3 311.7,191.7 324.0,189.4 336.3,184.0 348.6,180.6 360.9,176.9 373.2,171.3 385.5,206.8 397.8,208.5 410.1,204.3 422.4,219.5 434.7,218.0 447.0,219.6 459.3,218.1 471.6,215.4 483.9,208.4 496.2,212.1 508.5,209.7 520.8,206.6 533.1,205.5 545.4,204.9 557.7,200.8 570.0,198.0" fill="none" stroke="#c00000" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="588" y1="82" x2="616" y2="82" stroke="#c00000" stroke-width="2.6"/>
+<text x="622" y="86" font-size="11.5" fill="#222222">validation_loss</text>
+</svg>

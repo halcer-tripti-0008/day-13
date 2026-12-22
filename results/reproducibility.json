@@ -1,0 +1,12 @@
+{
+  "arm": "feature_extract",
+  "seed": 11,
+  "epochs_compared": 53,
+  "same_history": true,
+  "same_parameters": true,
+  "same_metrics": true,
+  "different_seed_changes_parameters": true,
+  "parameters_sha256": "a40c4ec83fb8dac4",
+  "different_seed_parameters_sha256": "9ccef5836db75735",
+  "test_roc_auc": 0.7734545454545455
+}

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="470" viewBox="0 0 860 470" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="860" height="470" fill="#ffffff"/>
+<text x="78" y="28" font-size="17" font-weight="600" fill="#111111">Test ROC-AUC against the number of labelled target rows</text>
+<line x1="78.0" y1="54" x2="78.0" y2="412" stroke="#e6e6e6" stroke-width="1"/>
+<text x="78.0" y="432" font-size="11" fill="#444444" text-anchor="middle">40.0</text>
+<line x1="192.4" y1="54" x2="192.4" y2="412" stroke="#e6e6e6" stroke-width="1"/>
+<text x="192.4" y="432" font-size="11" fill="#444444" text-anchor="middle">160.0</text>
+<line x1="306.8" y1="54" x2="306.8" y2="412" stroke="#e6e6e6" stroke-width="1"/>
+<text x="306.8" y="432" font-size="11" fill="#444444" text-anchor="middle">280.0</text>
+<line x1="421.2" y1="54" x2="421.2" y2="412" stroke="#e6e6e6" stroke-width="1"/>
+<text x="421.2" y="432" font-size="11" fill="#444444" text-anchor="middle">400.0</text>
+<line x1="535.6" y1="54" x2="535.6" y2="412" stroke="#e6e6e6" stroke-width="1"/>
+<text x="535.6" y="432" font-size="11" fill="#444444" text-anchor="middle">520.0</text>
+<line x1="650.0" y1="54" x2="650.0" y2="412" stroke="#e6e6e6" stroke-width="1"/>
+<text x="650.0" y="432" font-size="11" fill="#444444" text-anchor="middle">640.0</text>
+<line x1="78" y1="412.0" x2="650" y2="412.0" stroke="#eeeeee" stroke-width="1"/>
+<text x="68" y="416.0" font-size="11" fill="#444444" text-anchor="end">0.500</text>
+<line x1="78" y1="340.4" x2="650" y2="340.4" stroke="#eeeeee" stroke-width="1"/>
+<text x="68" y="344.4" font-size="11" fill="#444444" text-anchor="end">0.600</text>
+<line x1="78" y1="268.8" x2="650" y2="268.8" stroke="#eeeeee" stroke-width="1"/>
+<text x="68" y="272.8" font-size="11" fill="#444444" text-anchor="end">0.700</text>
+<line x1="78" y1="197.2" x2="650" y2="197.2" stroke="#eeeeee" stroke-width="1"/>
+<text x="68" y="201.2" font-size="11" fill="#444444" text-anchor="end">0.800</text>
+<line x1="78" y1="125.6" x2="650" y2="125.6" stroke="#eeeeee" stroke-width="1"/>
+<text x="68" y="129.6" font-size="11" fill="#444444" text-anchor="end">0.900</text>
+<line x1="78" y1="54.0" x2="650" y2="54.0" stroke="#eeeeee" stroke-width="1"/>
+<text x="68" y="58.0" font-size="11" fill="#444444" text-anchor="end">1.00</text>
+<line x1="78" y1="412" x2="650" y2="412" stroke="#333333" stroke-width="1.4"/>
+<line x1="78" y1="54" x2="78" y2="412" stroke="#333333" stroke-width="1.4"/>
+<text x="364.0" y="454" font-size="12" fill="#222222" text-anchor="middle">labelled target rows (log scale in the report table)</text>
+<text x="18" y="233.0" font-size="12" fill="#222222" text-anchor="middle" transform="rotate(-90 18 233.0)">test ROC-AUC</text>
+<polyline points="78.0,256.3 116.1,223.2 192.4,211.0 344.9,203.2 650.0,198.5" fill="none" stroke="#c00000" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="668" y1="60" x2="696" y2="60" stroke="#c00000" stroke-width="2.6"/>
+<text x="702" y="64" font-size="11.5" fill="#222222">scratch</text>
+<polyline points="78.0,217.0 116.1,215.0 192.4,209.2 344.9,204.4 650.0,201.1" fill="none" stroke="#1f4e79" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5"/>
+<line x1="668" y1="82" x2="696" y2="82" stroke="#1f4e79" stroke-width="2.6" stroke-dasharray="7 5"/>
+<text x="702" y="86" font-size="11.5" fill="#222222">feature_extract</text>
+<polyline points="78.0,224.5 116.1,216.5 192.4,212.1 344.9,206.0 650.0,202.6" fill="none" stroke="#2e7d32" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5"/>
+<line x1="668" y1="104" x2="696" y2="104" stroke="#2e7d32" stroke-width="2.6" stroke-dasharray="7 5"/>
+<text x="702" y="108" font-size="11.5" fill="#222222">fine_tune</text>
+</svg>

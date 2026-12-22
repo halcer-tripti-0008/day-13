@@ -1,0 +1,70 @@
+{
+  "arm": "self_supervised",
+  "seed": 11,
+  "layer_sizes": [
+    14,
+    24,
+    12,
+    1
+  ],
+  "trainable": [
+    false,
+    false,
+    true
+  ],
+  "threshold": 0.35,
+  "parameters_sha256": "859e4b496ea132e7",
+  "strategy": {
+    "name": "self_supervised",
+    "role": "primary",
+    "initialisation": "self_supervised",
+    "trainable": "head",
+    "frozen_layers": 2,
+    "learning_rate": 0.005,
+    "label_budget": 160,
+    "preprocessor": "shared",
+    "description": "denoising-autoencoder encoder frozen, output layer trained",
+    "control": "scratch"
+  },
+  "metrics": {
+    "validation": {
+      "n": 320,
+      "positives": 100,
+      "positive_rate": 0.3125,
+      "threshold": 0.35,
+      "accuracy": 0.7125,
+      "balanced_accuracy": 0.7418181818181818,
+      "precision": 0.5256410256410257,
+      "recall": 0.82,
+      "f1": 0.640625,
+      "specificity": 0.6636363636363637,
+      "roc_auc": 0.8094090909090909,
+      "log_loss": 0.4796969452560579,
+      "brier": 0.16121326464075686,
+      "true_negative": 146,
+      "false_positive": 74,
+      "false_negative": 18,
+      "true_positive": 82
+    },
+    "test": {
+      "n": 320,
+      "positives": 100,
+      "positive_rate": 0.3125,
+      "threshold": 0.35,
+      "accuracy": 0.709375,
+      "balanced_accuracy": 0.7122727272727273,
+      "precision": 0.5255474452554745,
+      "recall": 0.72,
+      "f1": 0.6075949367088608,
+      "specificity": 0.7045454545454546,
+      "roc_auc": 0.8025909090909091,
+      "log_loss": 0.48133655918284013,
+      "brier": 0.16340285095616638,
+      "true_negative": 155,
+      "false_positive": 65,
+      "false_negative": 28,
+      "true_positive": 72
+    }
+  },
+  "n_train": 160
+}

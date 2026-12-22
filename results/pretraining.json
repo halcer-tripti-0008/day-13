@@ -1,0 +1,89 @@
+[
+  {
+    "model_id": "day13-encoder-supervised",
+    "version": "1.0.0",
+    "role": "pretrained encoder (supervised)",
+    "objective": "supervised binary classification on the source label (downgrade)",
+    "architecture": [
+      14,
+      24,
+      12,
+      1
+    ],
+    "parameters": 673,
+    "encoder_parameters": 660,
+    "training_data": "source_subscribers.csv",
+    "training_rows": 5100,
+    "code_version": "fd3ec70",
+    "seed": 7,
+    "created_utc": "2026-12-22T12:28:14+00:00",
+    "licence": "project-owned weights, trained on synthetic data in this repository",
+    "intended_use": "encoder for transfer to the churn task in this exercise; not a general-purpose representation",
+    "limitations": "trained on synthetic source data with the same feature schema as the target; says nothing about transfer between real domains",
+    "hyperparameters": {
+      "source_rows": 6000,
+      "fit_rows": 5100,
+      "validation_rows": 900,
+      "source_positive_rate": 0.3395,
+      "epochs": 60,
+      "batch_size": 128,
+      "learning_rate": 0.005,
+      "l2": 0.001,
+      "patience": 12,
+      "seed": 7
+    },
+    "evaluation": {
+      "source_holdout_roc_auc": 0.8185944411434608,
+      "source_holdout_log_loss": 0.48599275848478996
+    },
+    "best_validation_loss": 0.48599275848478996,
+    "epochs_run": 14,
+    "best_epoch": 2,
+    "seconds": 0.316
+  },
+  {
+    "model_id": "day13-encoder-self_supervised",
+    "version": "1.0.0",
+    "role": "pretrained encoder (self_supervised)",
+    "objective": "denoising autoencoder reconstruction on source features (no labels)",
+    "architecture": [
+      14,
+      24,
+      12,
+      12,
+      24,
+      14
+    ],
+    "parameters": 1478,
+    "encoder_parameters": 660,
+    "training_data": "source_subscribers.csv",
+    "training_rows": 5100,
+    "code_version": "fd3ec70",
+    "seed": 8,
+    "created_utc": "2026-12-22T12:28:14+00:00",
+    "licence": "project-owned weights, trained on synthetic data in this repository",
+    "intended_use": "encoder for transfer to the churn task in this exercise; not a general-purpose representation",
+    "limitations": "trained on synthetic source data with the same feature schema as the target; says nothing about transfer between real domains",
+    "hyperparameters": {
+      "source_rows": 6000,
+      "fit_rows": 5100,
+      "validation_rows": 900,
+      "epochs": 60,
+      "batch_size": 128,
+      "learning_rate": 0.003,
+      "l2": 0.0001,
+      "patience": 12,
+      "corruption_probability": 0.15,
+      "seed": 8
+    },
+    "evaluation": {
+      "best_denoised_validation_mse": 0.08408823993129816,
+      "clean_validation_mse": 0.018879158973172838,
+      "input_variance": 0.6055505506129756
+    },
+    "best_validation_loss": 0.08408823993129816,
+    "epochs_run": 60,
+    "best_epoch": 57,
+    "seconds": 3.361
+  }
+]

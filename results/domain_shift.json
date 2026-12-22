@@ -1,0 +1,115 @@
+{
+  "features": [
+    {
+      "feature": "tenure_months",
+      "source_mean": -6.217248937900877e-18,
+      "target_mean": -0.3227763038379674,
+      "smd": -0.3480556529955801,
+      "abs_smd": 0.3480556529955801
+    },
+    {
+      "feature": "monthly_charges",
+      "source_mean": 5.601445233575457e-16,
+      "target_mean": -0.8544435648222191,
+      "smd": -0.9696566923969918,
+      "abs_smd": 0.9696566923969918
+    },
+    {
+      "feature": "total_charges",
+      "source_mean": 4.884981308350689e-17,
+      "target_mean": -0.5185885372007872,
+      "smd": -0.6193376845113971,
+      "abs_smd": 0.6193376845113971
+    },
+    {
+      "feature": "num_services",
+      "source_mean": 9.059419880941277e-17,
+      "target_mean": -0.24860799805275208,
+      "smd": -0.2668158134141588,
+      "abs_smd": 0.2668158134141588
+    },
+    {
+      "feature": "avg_monthly_usage_gb",
+      "source_mean": -2.7829590483937255e-17,
+      "target_mean": -1.1281403007472166,
+      "smd": -1.2612937077817548,
+      "abs_smd": 1.2612937077817548
+    },
+    {
+      "feature": "support_tickets_90d",
+      "source_mean": -9.000207986294602e-17,
+      "target_mean": -0.32943140613382127,
+      "smd": -0.3597275955891283,
+      "abs_smd": 0.3597275955891283
+    },
+    {
+      "feature": "late_payments_12m",
+      "source_mean": 7.105427357601002e-17,
+      "target_mean": 0.2720005203501507,
+      "smd": 0.24821881342232183,
+      "abs_smd": 0.24821881342232183
+    },
+    {
+      "feature": "contract=month-to-month",
+      "source_mean": 0.4255,
+      "target_mean": 0.5802083333333333,
+      "smd": 0.3130980814509331,
+      "abs_smd": 0.3130980814509331
+    },
+    {
+      "feature": "contract=one_year",
+      "source_mean": 0.30366666666666664,
+      "target_mean": 0.2375,
+      "smd": -0.14930849430119023,
+      "abs_smd": 0.14930849430119023
+    },
+    {
+      "feature": "contract=two_year",
+      "source_mean": 0.2708333333333333,
+      "target_mean": 0.18229166666666666,
+      "smd": -0.2126500421304026,
+      "abs_smd": 0.2126500421304026
+    },
+    {
+      "feature": "payment_method=bank_transfer",
+      "source_mean": 0.307,
+      "target_mean": 0.209375,
+      "smd": -0.22441159357289375,
+      "abs_smd": 0.22441159357289375
+    },
+    {
+      "feature": "payment_method=credit_card",
+      "source_mean": 0.3566666666666667,
+      "target_mean": 0.2375,
+      "smd": -0.262946292678882,
+      "abs_smd": 0.262946292678882
+    },
+    {
+      "feature": "payment_method=electronic_check",
+      "source_mean": 0.18583333333333332,
+      "target_mean": 0.33645833333333336,
+      "smd": 0.347941021276308,
+      "abs_smd": 0.347941021276308
+    },
+    {
+      "feature": "payment_method=mailed_check",
+      "source_mean": 0.1505,
+      "target_mean": 0.21666666666666667,
+      "smd": 0.1714800464162398,
+      "abs_smd": 0.1714800464162398
+    }
+  ],
+  "max_abs_smd": 1.2612937077817548,
+  "max_abs_smd_feature": "avg_monthly_usage_gb",
+  "mean_abs_smd": 0.41106725228129876,
+  "n_features_over_0_5": 3,
+  "n_features_over_0_2": 12,
+  "severity": "large",
+  "labels": {
+    "source_positive_rate": 0.3395,
+    "target_positive_rate": 0.311875,
+    "absolute_difference": 0.02762500000000001,
+    "source_label": "downgraded",
+    "target_label": "churned"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "rule": "A pretrained model has at least three separate licences to check: the code, the weights, and the terms attached to the data the weights were trained on. Passing the first two does not settle the third.",
+  "reviewed_utc": "2026-12-22",
+  "candidates": [
+    {
+      "name": "torchvision resnet50 (ImageNet weights)",
+      "task": "image classification",
+      "code_licence": "BSD-3-Clause",
+      "code_licence_verified": true,
+      "code_licence_source": "https://github.com/pytorch/vision/blob/main/LICENSE",
+      "weights_licence": "inherits the ImageNet terms of access",
+      "training_data_terms": "ImageNet is distributed for non-commercial research; the terms of access must be read before any commercial use of weights trained on it",
+      "commercial_use": "unclear without reading the ImageNet terms",
+      "decision": "rejected",
+      "reason": "no image data in this task, no GPU, and the weights' training-data terms would need a legal read before use"
+    },
+    {
+      "name": "google-bert/bert-base-uncased",
+      "task": "masked language modelling",
+      "code_licence": "Apache-2.0",
+      "code_licence_verified": true,
+      "code_licence_source": "https://huggingface.co/google-bert/bert-base-uncased",
+      "weights_licence": "Apache-2.0 (model card)",
+      "training_data_terms": "BookCorpus + English Wikipedia",
+      "commercial_use": "permitted by Apache-2.0, subject to its notices",
+      "decision": "rejected",
+      "reason": "tabular task with 14 numeric/categorical columns; no text to encode"
+    },
+    {
+      "name": "TabPFN (tabular foundation model)",
+      "task": "small-table classification",
+      "code_licence": "see repository",
+      "code_licence_verified": false,
+      "code_licence_source": "https://github.com/PriorLabs/TabPFN",
+      "weights_licence": "NOT VERIFIED \u2014 check the model card before use",
+      "training_data_terms": "NOT VERIFIED",
+      "commercial_use": "NOT VERIFIED",
+      "decision": "rejected",
+      "reason": "the closest fit to this task, but its weights licence and commercial terms were not verified offline, and the exercise needs the pretraining step to be visible rather than packaged"
+    }
+  ],
+  "n_candidates": 3,
+  "n_code_licence_verified": 2,
+  "n_unverified": 1,
+  "third_party_weights_used": false,
+  "statement": "No third-party weights were downloaded or used. Every encoder in this repository was trained here on project-owned synthetic data, so the only licences that apply are this repository's own."
+}
