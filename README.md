@@ -236,6 +236,39 @@ result more interesting rather than less: the frozen encoder still works because
 the *drivers* overlap even though the *levels* do not. It is also the main reason
 not to read these numbers as "transfer learning always helps".
 
+## Audit of the existing experiment (Task A)
+
+Before adding anything, the Day 11/12 pipeline was re-checked against its own
+claims. Each check is a test, not an opinion:
+
+| check | what was verified | evidence |
+|---|---|---|
+| split | 1,600 rows → 960 / 320 / 320, stratified within 0.03 of the 0.312 base rate, disjoint, and stable across calls | `test_split_is_disjoint_stratified_and_stable` |
+| preprocessing | fitted before any model sees data; corrupting **every test row** leaves the fitted statistics, the training curve and the final weights bit-identical | `test_split_never_leaks_test_rows_into_preprocessing` |
+| metrics | accuracy, precision, recall, F1, balanced accuracy, ROC-AUC (Mann–Whitney), log loss and Brier implemented from their definitions and range-checked on every run | `src/metrics.py`, `test_metrics_are_well_formed` |
+| leakage | `churn_reason_code` and `retention_offer` never appear in any feature matrix | `test_feature_names_exclude_post_outcome_columns` |
+| reproducibility | same seed → identical 53-epoch history and parameter hash `a40c4ec83fb8dac4`; different seed → different weights | `results/reproducibility.json` |
+| error analysis | confusion counts per arm and the train–validation gap are stored for every run | `results/strategies.json` |
+
+### Error analysis (seed 11, test split: 320 rows, 100 positives)
+
+| arm | TP | FN | FP | TN | precision | recall | F1 | train−val loss gap |
+|---|---|---|---|---|---|---|---|---|
+| `scratch` | 71 | 29 | 61 | 159 | 0.54 | 0.71 | 0.61 | **0.292** |
+| `feature_extract` | 43 | 57 | 31 | 189 | 0.58 | 0.43 | 0.49 | 0.032 |
+| `self_supervised` | 72 | 28 | 65 | 155 | 0.53 | 0.72 | 0.61 | 0.031 |
+| `frozen_random` | 79 | 21 | 99 | 121 | 0.44 | 0.79 | 0.57 | 0.042 |
+
+Two failures with different causes. The **from-scratch** arm overfits: training
+loss ends 0.29 below validation, and its errors are split between 29 missed
+churners and 61 false alarms. The **frozen** arms do not overfit at all (gap
+0.03), but their scores compress towards the base rate, so the F1-optimal
+threshold learned on validation transfers badly — `feature_extract`'s recall
+falls to 0.43 at its chosen threshold while its AUC is the higher of the two.
+The lesson: a model that *ranks* best is not automatically the model that
+*thresholds* best, which is exactly why the claim gate uses AUC and why F1 is
+reported with the threshold caveat rather than as a headline.
+
 ## Pretraining vs fine-tuning vs inference
 
 The three stages are separate in the code, in the artifacts and in what they are
@@ -346,7 +379,10 @@ the fitted statistics, the training curve and the final weights bit-identical
   interaction the encoder did not already contain. That is the definition of
   feature extraction, not a flaw — but it caps what the arm can reach.
 * **Fine-tuning used a 200-epoch cap with early stopping.** Longer budgets could
-  change the fine-tuning result; the cap is the same for every arm.
+  change the fine-tuning result; the cap is the same for every arm. The
+  `self_supervised` arm used the full 200 epochs and was still improving by less
+  than 0.001 validation loss per epoch, so its 0.792 is a lower bound at this
+  budget rather than a converged optimum.
 * **F1 moves with the threshold.** Test F1 for `feature_extract` (0.560) is
   below `scratch` (0.598) even though its AUC is higher: the validation-tuned
   threshold transfers imperfectly. AUC is the safer comparison and is what the
