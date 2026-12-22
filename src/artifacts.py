@@ -5,11 +5,11 @@ from __future__ import annotations
 import csv
 import json
 from pathlib import Path
-from typing import Dict, Iterable, List, Sequence
+from typing import Dict, List, Sequence
 
 import numpy as np
 
-from . import config, reporting, svgplot
+from . import reporting, svgplot
 
 HISTORY_FIELDS = [
     "epoch",

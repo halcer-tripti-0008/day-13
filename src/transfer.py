@@ -34,7 +34,7 @@ from typing import Dict, List, Optional, Sequence
 
 import numpy as np
 
-from . import config, data, metrics, pretraining, stats, training
+from . import config, data, metrics, stats, training
 from .nn import MLP
 from .pretraining import PretrainResult
 
